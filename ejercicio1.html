@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pastelería Dulce Sabor</title>
+
+    <style>
+        body{
+            margin:0;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #f8e1ff, #ffd6f6);
+            color:#333;
+        }
+
+        header{
+            background: linear-gradient(90deg, #c77dff, #ff99cc);
+            padding:20px;
+            text-align:center;
+            color:white;
+            box-shadow:0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        header img{
+            width:120px;
+            border-radius:50%;
+        }
+
+        h2{
+            text-align:center;
+            margin-top:30px;
+            color:#8a2be2;
+        }
+
+        .container{
+            width:90%;
+            margin:auto;
+        }
+
+        .grid{
+            display:grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap:20px;
+            margin:20px 0;
+        }
+
+        .card{
+            background:white;
+            border-radius:15px;
+            overflow:hidden;
+            box-shadow:0 4px 10px rgba(0,0,0,0.1);
+            transition:0.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-5px);
+            box-shadow:0 6px 15px rgba(0,0,0,0.2);
+        }
+
+        .card img{
+            width:100%;
+            height:200px;
+            object-fit:cover;
+        }
+
+        footer{
+            background:#c77dff;
+            color:white;
+            text-align:center;
+            padding:20px;
+            margin-top:30px;
+        }
+
+        .contact{
+            background:white;
+            padding:20px;
+            border-radius:15px;
+            width:300px;
+            margin:20px auto;
+            text-align:center;
+            box-shadow:0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .contact p{
+            font-size:18px;
+            font-weight:bold;
+            color:#ff66b2;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <img src="logo pastekeria.png">
+    <h1>Dulce Sabor</h1>
+    <p>La mejor experiencia en pasteles</p>
+</header>
+
+<div class="container">
+
+    <h2>Nuestra Pastelería</h2>
+    <div class="grid">
+        <div class="card"><img src="1.jpg"></div>
+        <div class="card"><img src="2.jfif"></div>
+        <div class="card"><img src="3.webp"></div>
+    </div>
+
+    <h2>Nuestros Pasteles</h2>
+    <div class="grid">
+        <div class="card"><img src="pastel1.jfif"></div>
+        <div class="card"><img src="pastel2.avif"></div>
+        <div class="card"><img src="pastel3.jfif"></div>
+        <div class="card"><img src="pastel4.jpg"></div>
+    </div>
+
+    <h2>Contáctanos</h2>
+    <div class="contact">
+        <p>📞 5341-2152</p>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Pastelería Dulce Sabor</p>
+</footer>
+
+</body>
+</html>
